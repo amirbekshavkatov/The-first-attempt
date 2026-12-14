@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="uz">
 <head>
@@ -13,53 +12,130 @@
             padding: 20px;
             text-align: center;
         }
-        h1 {
-            color: #333;
-        }
+        h1 { color: #333; }
+        .subtitle { color: #666; margin-bottom: 30px; }
         .gallery {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 20px;
             max-width: 1200px;
-            margin: 30px auto;
+            margin: 0 auto;
         }
         .card {
             background: white;
             padding: 15px;
             border-radius: 10px;
             box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: scale(1.03);
         }
         .card img {
             width: 100%;
-            height: auto;
+            height: 250px;
+            object-fit: cover;
             border-radius: 5px;
+            cursor: pointer;
         }
         .card p {
             font-weight: bold;
-            color: #555;
+            color: #444;
             margin-top: 10px;
+            margin-bottom: 0;
         }
     </style>
 </head>
 <body>
 
     <h1>Mening Algoritmlarim va Blok-sxemalarim</h1>
-    <p>Muallif: Amirbek Shavkatov</p>
+    <p class="subtitle">Muallif: Amirbek Shavkatov (Kattalashtirish uchun rasm ustiga bosing)</p>
 
     <div class="gallery">
         <div class="card">
-            <img src="08c00529-d465-4e2e-9013-d0356c0ade9b.jpg" alt="1-algoritm">
-            <p>1-algoritm blok-sxemasi</p>
+            <a href="08c00529-d465-4e2e-9013-d0356c0ade9b.jpg" target="_blank">
+                <img src="08c00529-d465-4e2e-9013-d0356c0ade9b.jpg" alt="1-algoritm">
+            </a>
+            <p>1-algoritm</p>
         </div>
         <div class="card">
-            <img src="12637060-4522-4008-981d-e30fab72f6a8.jpg" alt="2-algoritm">
-            <p>2-algoritm blok-sxemasi</p>
+            <a href="12637060-4522-4008-981d-e30fab72f6a8.jpg" target="_blank">
+                <img src="12637060-4522-4008-981d-e30fab72f6a8.jpg" alt="2-algoritm">
+            </a>
+            <p>2-algoritm</p>
         </div>
         <div class="card">
-            <img src="13208f61-6bb6-4341-9534-6617ac2e25a8.jpg" alt="3-algoritm">
-            <p>3-algoritm blok-sxemasi</p>
+            <a href="13208f61-6bb6-4341-9534-6617ac2e25a8.jpg" target="_blank">
+                <img src="13208f61-6bb6-4341-9534-6617ac2e25a8.jpg" alt="3-algoritm">
+            </a>
+            <p>3-algoritm</p>
         </div>
-        <!-- Qolgan rasmlarni ham shu tartibda qo'shib chiqing -->
+        <div class="card">
+            <a href="14429f63-48b9-4641-ab68-d2dcd157a677.jpg" target="_blank">
+                <img src="14429f63-48b9-4641-ab68-d2dcd157a677.jpg" alt="4-algoritm">
+            </a>
+            <p>4-algoritm</p>
+        </div>
+        <div class="card">
+            <a href="2649ac7a-b5db-407d-9d81-2ba132b1404d.jpg" target="_blank">
+                <img src="2649ac7a-b5db-407d-9d81-2ba132b1404d.jpg" alt="5-algoritm">
+            </a>
+            <p>5-algoritm</p>
+        </div>
+        <div class="card">
+            <a href="3719d810-3310-4521-9f61-2efbbed5a54a.jpg" target="_blank">
+                <img src="3719d810-3310-4521-9f61-2efbbed5a54a.jpg" alt="6-algoritm">
+            </a>
+            <p>6-algoritm</p>
+        </div>
+        <div class="card">
+            <a href="3b570fd0-dfff-458c-a861-79d3abdec720.jpg" target="_blank">
+                <img src="3b570fd0-dfff-458c-a861-79d3abdec720.jpg" alt="7-algoritm">
+            </a>
+            <p>7-algoritm</p>
+        </div>
+        <div class="card">
+            <a href="3c8b551d-a7db-4a5c-8d36-fefa0589842b.jpg" target="_blank">
+                <img src="3c8b551d-a7db-4a5c-8d36-fefa0589842b.jpg" alt="8-algoritm">
+            </a>
+            <p>8-algoritm</p>
+        </div>
+        <div class="card">
+            <a href="61d1f5a6-1805-4fc8-a60a-f1668f38ca05.jpg" target="_blank">
+                <img src="61d1f5a6-1805-4fc8-a60a-f1668f38ca05.jpg" alt="9-algoritm">
+            </a>
+            <p>9-algoritm</p>
+        </div>
+        <div class="card">
+            <a href="77dd3ca4-03fa-4318-81e8-2708e6e6f1e4.jpg" target="_blank">
+                <img src="77dd3ca4-03fa-4318-81e8-2708e6e6f1e4.jpg" alt="10-algoritm">
+            </a>
+            <p>10-algoritm</p>
+        </div>
+        <div class="card">
+            <a href="8eae99a4-20e1-4684-9c12-84a252458d8e.jpg" target="_blank">
+                <img src="8eae99a4-20e1-4684-9c12-84a252458d8e.jpg" alt="11-algoritm">
+            </a>
+            <p>11-algoritm</p>
+        </div>
+        <div class="card">
+            <a href="a6b6ee14-6d52-44ff-aa0e-4c17257d1620.jpg" target="_blank">
+                <img src="a6b6ee14-6d52-44ff-aa0e-4c17257d1620.jpg" alt="12-algoritm">
+            </a>
+            <p>12-algoritm</p>
+        </div>
+        <div class="card">
+            <a href="bffaedca-0a1e-4e64-a168-9505fbc78586.jpg" target="_blank">
+                <img src="bffaedca-0a1e-4e64-a168-9505fbc78586.jpg" alt="13-algoritm">
+            </a>
+            <p>13-algoritm</p>
+        </div>
+        <div class="card">
+            <a href="c763e840-4249-46c3-8629-4c92810fe8bc.jpg" target="_blank">
+                <img src="c763e840-4249-46c3-8629-4c92810fe8bc.jpg" alt="14-algoritm">
+            </a>
+            <p>14-algoritm</p>
+        </div>
     </div>
 
 </body>
