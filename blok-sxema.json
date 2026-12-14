@@ -1,0 +1,53 @@
+{
+  "app": "ordexa-flowchart",
+  "schema": 1,
+  "title": "",
+  "program": [
+    {
+      "id": "n1jogs",
+      "kind": "declare",
+      "names": [
+        "a"
+      ],
+      "varType": "integer"
+    },
+    {
+      "id": "n2ivys",
+      "kind": "input",
+      "target": "a"
+    },
+    {
+      "id": "n3xmm6",
+      "kind": "if",
+      "condition": "a>0",
+      "whenTrue": [
+        {
+          "id": "n4lg41",
+          "kind": "output",
+          "expr": "\"Musbat\""
+        }
+      ],
+      "whenFalse": [
+        {
+          "id": "n5pf9n",
+          "kind": "if",
+          "condition": "a==0",
+          "whenTrue": [
+            {
+              "id": "n65f7l",
+              "kind": "output",
+              "expr": "\"0\""
+            }
+          ],
+          "whenFalse": [
+            {
+              "id": "n73wf2",
+              "kind": "output",
+              "expr": "\"manfiy\""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

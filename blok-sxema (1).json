@@ -1,0 +1,44 @@
+{
+  "app": "ordexa-flowchart",
+  "schema": 1,
+  "title": "",
+  "program": [
+    {
+      "id": "n175y9",
+      "kind": "declare",
+      "names": [
+        "a"
+      ],
+      "varType": "integer"
+    },
+    {
+      "id": "n2ycm8",
+      "kind": "output",
+      "expr": "\"Hafta kunini kirizing\""
+    },
+    {
+      "id": "n30lz2",
+      "kind": "input",
+      "target": "a"
+    },
+    {
+      "id": "n4k44w",
+      "kind": "if",
+      "condition": "a==\"1\" || a==\"3\" || a==\"5\"",
+      "whenTrue": [
+        {
+          "id": "n56da4",
+          "kind": "output",
+          "expr": "\"Ish kuni\""
+        }
+      ],
+      "whenFalse": [
+        {
+          "id": "n6aaz7",
+          "kind": "output",
+          "expr": "\"dam olish kuni\""
+        }
+      ]
+    }
+  ]
+}
